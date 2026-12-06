@@ -1,0 +1,5 @@
+{
+	"plugins":{
+		"newGameDialogPlugin":"engineering.pointless.defaultcharacternames.DefaultNameNewGameDialogPlugin",
+	},
+}

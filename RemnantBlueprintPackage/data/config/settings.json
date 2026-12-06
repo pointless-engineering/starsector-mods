@@ -1,0 +1,9 @@
+{
+	# Holographic "package" art shown on the item (MultiBlueprintItemPlugin.render looks up
+	# category "blueprint_packages", key = item id). Reuses vanilla's high-tech package art.
+	"graphics":{
+		"blueprint_packages":{
+			"pleng_remnant_bp":"graphics/icons/cargo/package_hightech.png",
+		},
+	},
+}

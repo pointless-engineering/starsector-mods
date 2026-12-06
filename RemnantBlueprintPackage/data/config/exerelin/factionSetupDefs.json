@@ -1,0 +1,18 @@
+{
+	# Nexerelin's starting care package (merged into Nexerelin's own factionSetupDefs.json; ignored
+	# without Nexerelin). Nex only offers blueprint packages that some faction starts with, so this
+	# package has to be added as an item of its own. Cost 200 is twice the default 100-point budget,
+	# the same as Nex's XIV package: a deliberate cheat option, only takeable by raising
+	# nex_factionSetupMaxPoints.
+	"items":{
+		"pleng_remnant_bp":{
+			"name":"Remnant Blueprint Package",
+			"cost":200,
+			"className":"exerelin.world.factionsetup.BlueprintItem",
+			"params":{
+				"id":"pleng_remnant_bp",
+			},
+			"sortOrder":0,	# same as the faction blueprint packages Nex adds
+		},
+	},
+}

@@ -1,0 +1,17 @@
+# Built mod jars. They are written in place so that a symlinked dev install
+# loads them, and they ship in the release zips, not in git.
+/*/jars/*.jar
+
+# Gradle
+.gradle/
+build/
+.kotlin/
+local.properties
+
+# Local scratch and IDE files
+work/
+.idea/
+*.iml
+.vscode/
+# Output of the VS Code Java / Eclipse language server
+bin/

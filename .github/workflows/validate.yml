@@ -1,0 +1,22 @@
+# Runs the checks that need no game files. Compiling needs the game's own
+# jars, which can't be redistributed, so mods are built locally only.
+name: validate
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: Validate mods
+        run: ./gradlew validate

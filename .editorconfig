@@ -1,0 +1,14 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+
+[*.{java,kt,kts}]
+indent_style = space
+indent_size = 4
+
+# Files under data/ follow the game's own convention of tab indentation.
+[*/data/**.json]
+indent_style = tab

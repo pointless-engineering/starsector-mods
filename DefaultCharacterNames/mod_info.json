@@ -1,0 +1,11 @@
+{
+    "id": "pleng_default_character_names",
+    "name": "Default Character and Faction Names",
+    "author": "PointlessEngineering",
+    "utility": "true",
+    "version": "1.0.0",
+    "description": "Pre-fills the new-game screen, and optionally the faction setup dialog, with default names. Supports LunaLib config.",
+    "gameVersion": "0.98.5a-RC9",
+    "jars": ["jars/DefaultCharacterNames.jar"],
+    "modPlugin": "engineering.pointless.defaultcharacternames.DefaultCharacterNamesModPlugin"
+}

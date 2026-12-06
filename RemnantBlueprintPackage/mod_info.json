@@ -1,0 +1,9 @@
+{
+  "id": "pleng_remnant_blueprint_package",
+  "name": "Remnant Blueprint Package",
+  "author": "PointlessEngineering",
+  "version": "1.0.0",
+  "description": "Adds a very rare findable Remnant blueprint package for non-restricted Remnant content.",
+  "gameVersion": "0.98.5a-RC9",
+  "jars": ["jars/RemnantBlueprintPackage.jar"]
+}

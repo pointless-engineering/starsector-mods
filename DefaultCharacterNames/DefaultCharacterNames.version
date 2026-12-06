@@ -1,0 +1,11 @@
+{
+    "masterVersionFile": "https://raw.githubusercontent.com/pointless-engineering/starsector-mods/main/DefaultCharacterNames/DefaultCharacterNames.version",
+    "modName": "Default Character and Faction Names",
+    "modVersion": {
+        "major": 1,
+        "minor": 0,
+        "patch": 0
+    },
+    "directDownloadURL": "https://github.com/pointless-engineering/starsector-mods/releases",
+    "changelogURL": "https://raw.githubusercontent.com/pointless-engineering/starsector-mods/main/DefaultCharacterNames/CHANGELOG.md"
+}
