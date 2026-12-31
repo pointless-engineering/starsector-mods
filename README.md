@@ -10,6 +10,7 @@ This repository holds small mods for [Starsector](https://fractalsoftworks.com/)
 | [Remnant Blueprint Package](RemnantBlueprintPackage/) | Adds a very rare findable Remnant blueprint package for non-restricted Remnant content. Also adds it to the Nex care package. |
 | [Modded Masteries](ModdedMasteries/) | Shared core for the Modded Masteries packs, which give other mods' ships curated [Ship Mastery System](https://github.com/qcwxezda/Starsector-Ship-Mastery-System) trees. Each pack needs it. |
 | [Modded Masteries: Secrets of the Frontier](MM-SotF/) | Mastery trees for Secrets of the Frontier's Dustkeeper drones and droneships, and for Sierra's Pledge and Vow. |
+| [Modded Masteries: DEX](MM-DEX/) | Mastery trees for Domain Explorarium Expansion's automated derelicts, and for DEX Derelict Accessories' Dustkeeper proxies and pirate Hacked Drones. |
 
 Each mod's folder has its own README.
 

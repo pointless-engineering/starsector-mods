@@ -1,0 +1,11 @@
+# DEX automated derelicts (tag derelict_2, automated, not stations): max level is MaxCRFloor
+# only, matching SMS's derelict_drone preset for hulls tagged "derelict".
+{
+  "pleng_mm_dex_derelict2_drone": {
+    "preset": "_DEFAULT_",
+    "presetCheckScript": "engineering.pointless.moddedmasteries.dex.Derelict2DroneCheck",
+    "levels": {
+      "max": "MaxCRFloor"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "pleng_mm_dex",
+  "name": "Modded Masteries: DEX",
+  "author": "PointlessEngineering",
+  "version": "1.0.0",
+  "description": "Ship Mastery System trees for Domain Explorarium Expansion hulls. DEX Derelict Accessories' Dustkeeper proxy drones and pirate Hacked Drone hulls get curated capstone options; DEX's derelict_2 drones get the same max-CR floor capstone as other derelicts.",
+  "gameVersion": "0.98.5a-RC10",
+  "jars": ["jars/MM-DEX.jar"],
+  "dependencies": [
+    {"id": "shipmasterysystem", "name": "Ship Mastery System"},
+    {"id": "pleng_modded_masteries", "name": "Modded Masteries"}
+  ]
+}

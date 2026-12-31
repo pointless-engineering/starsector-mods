@@ -1,0 +1,376 @@
+# Per-hull capstones for DEX Derelict Accessories' Dustkeeper proxy drones: A = max-CR floor
+# (volume), B = curated ship-system mastery (quality), C = random. Merged into SMS's
+# mastery_assignments.json.
+# The proxies carry Secrets of the Frontier's sotf_dustkeeper_aux tag. MM-SotF's
+# pleng_mm_sotf_dustkeeper_proxy preset gives every such proxy A floor / B random / C random;
+# these entries override the max level with the curated B option. Without MM-SotF, they still
+# apply to the listed hulls.
+# Also DEX Derelict Accessories' pirate "Hacked Drone" hulls, listed first: A = the
+# hull's ship-system mastery, B = a generic effect for its role, C = a second fitting system
+# mastery where there is one. They match no tag preset, so levels 1-6 are SMS's default tree.
+# Reasons are in the README. Stockpile (P) has no entry (civilian: SMS's logistic preset).
+{
+  "DEX_warden_p": {
+    "levels": {
+      "max": {
+        "A": "AAFRangeDamage",
+        "B": "BallisticFireRateHullLevel"
+      }
+    }
+  },
+  "DEX_defender_p": {
+    "levels": {
+      "max": {
+        "A": "EMPEmitterFluxBoost",
+        "B": "ShieldEfficiencyHardFlux",
+        "C": "EMPEmitterFragDamage"
+      }
+    }
+  },
+  "DEX_picket_p": {
+    "levels": {
+      "max": {
+        "A": "ManeuveringJetsBoost",
+        "B": "BallisticFireRateHullLevel",
+        "C": "ManeuveringJetsDR"
+      }
+    }
+  },
+  "DEX_sentry_p": {
+    "levels": {
+      "max": {
+        "A": "FMRRegen",
+        "B": "MissileRoFFluxLevel",
+        "C": "FMRNoFlux"
+      }
+    }
+  },
+  "DEX_pallisade_p": {
+    "levels": {
+      "max": {
+        "A": "ManeuveringJetsDR",
+        "B": "PhasedCRDegradation",
+        "C": "ManeuveringJetsBoost"
+      }
+    }
+  },
+  "DEX_palahound": {
+    "levels": {
+      "max": {
+        "A": "ManeuveringJetsDR",
+        "B": "MaxCRFloor",
+        "C": "ManeuveringJetsBoost"
+      }
+    }
+  },
+  "DEX_bailey_p": {
+    "levels": {
+      "max": {
+        "A": "FMRRegen",
+        "B": "MissileRoFFluxLevel",
+        "C": "FMRNoFlux"
+      }
+    }
+  },
+  "DEX_bastillon_P": {
+    "levels": {
+      "max": {
+        "A": "QuantumDisruptorDuration",
+        "B": "PhasedCRDegradation"
+      }
+    }
+  },
+  "DEX_bastillon2_p": {
+    "levels": {
+      "max": {
+        "A": "CanisterFlakWhileVenting",
+        "B": "BallisticFireRateHullLevel"
+      }
+    }
+  },
+  "DEX_berserker_p": {
+    "levels": {
+      "max": {
+        "A": "AAFRangeDamage",
+        "B": "BallisticFireRateFluxLevel"
+      }
+    }
+  },
+  "DEX_barracks_p": {
+    "levels": {
+      "max": {
+        "A": "FMRFastReplacement",
+        "B": "MinimumReplacementRate",
+        "C": "FMRRegen"
+      }
+    }
+  },
+  "DEX_silo_p": {
+    "levels": {
+      "max": {
+        "A": "MissileAutoforgeExtraCharge",
+        "B": "MissileRoFFluxLevel"
+      }
+    }
+  },
+  "DEX_rampart_p": {
+    "levels": {
+      "max": {
+        "A": "AAFRangeDamage",
+        "B": "ArmorRepair"
+      }
+    }
+  },
+  "DEX_battlement_p_core": {
+    "levels": {
+      "max": {
+        "A": "FlareRegen",
+        "B": "ShieldEfficiencyHardFlux",
+        "C": "ReactiveFortressShield"
+      }
+    }
+  },
+  "DEX_pasture_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "ReserveDeploymentBoost",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_barrier_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "BurnDriveDR",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_wartry_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "AAFRangeDamage",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_bailey_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "FMRRegen",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_pallisade_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "PlasmaJetsDissipation",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_catapult_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "LidarArrayRange",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_fullisade_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "ManeuveringJetsDR",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_antiphase_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "QuantumDisruptorDuration",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_berserker2_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "AAFRangeDamage",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_bastillon2_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "ManeuveringJetsDR",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_blockade_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "BurnDriveDR",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_marche_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "AAFRangeDamage",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_supersade_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "ManeuveringJetsDR",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_silet_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "FMRRegen",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_bore_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "HEFRangeRoF",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_guardhouse_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "ReserveDeploymentBoost",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_silo_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "FMRRegen",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_trench_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "BurnDriveDR",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_torus_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "TargetingFeedBoost",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_barracks_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "ReserveDeploymentBoost",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_garrison_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "TargetingFeedBoost",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_forerunner_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "FMRRegen",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_trepart_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "BurnDriveDR",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_battlement_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "PlasmaBurnEngineRepair",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_fort_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "TargetingFeedBoost",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_redstone_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "NovaBurstDamage",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "DEX_keep_proxy": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "SkimmerDR",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  }
+}
