@@ -1,0 +1,13 @@
+{
+  "id": "pleng_mm_sotf",
+  "name": "Modded Masteries: Secrets of the Frontier",
+  "author": "PointlessEngineering",
+  "version": "1.0.0",
+  "description": "Ship Mastery System trees for Secrets of the Frontier's Dustkeeper hulls. Proxy drones get a capstone choice between a max-CR floor and a curated or random alternative (this also covers DEX Derelict Accessories' proxies); the Picket (PROX) drone gets a fixed tree built around its self-destruct charge; the bespoke Dustkeeper droneships get curated capstone pairs; Sierra's Pledge and Vow get capstones built around Concord Shift.",
+  "gameVersion": "0.98.5a-RC10",
+  "jars": ["jars/MM-SotF.jar"],
+  "dependencies": [
+    {"id": "shipmasterysystem", "name": "Ship Mastery System"},
+    {"id": "pleng_modded_masteries", "name": "Modded Masteries"}
+  ]
+}

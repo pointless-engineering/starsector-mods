@@ -1,0 +1,13 @@
+id,tier,tags,priority,default_strength,script
+# Modded Masteries: Secrets of the Frontier. Effects of this pack's own (PLAN SF3: Sierra's Pledge and Vow),,,,,
+# active only on hulls whose system is Concord Shift (sotf_concordshift). No random selection; curated levels only.,,,,,
+pleng_mm_sotf_DeeperConcord,4,combat unique,,0.25,engineering.pointless.moddedmasteries.sotf.DeeperConcord
+pleng_mm_sotf_ExtraCharge,4,combat unique,,1,engineering.pointless.moddedmasteries.sotf.ExtraCharge
+pleng_mm_sotf_EmergenceStrike,4,combat unique,,0.2,engineering.pointless.moddedmasteries.sotf.EmergenceStrike
+# PLAN SF2: the Picket (PROX)'s fixed tree. Active only on hulls with the Shock Package (sotf_aux_shock),,,,,
+# so only where the pack's sotf_picket_aux entry names them. No random selection; ordinary NPC weight (D6).,,,,,
+pleng_mm_sotf_ProximityFuse,3,combat unique,,450,engineering.pointless.moddedmasteries.sotf.ProximityFuse
+pleng_mm_sotf_OverchargedArcs,3,combat unique,,150,engineering.pointless.moddedmasteries.sotf.OverchargedArcs
+pleng_mm_sotf_ShapedCharge,3,combat unique,,0.15,engineering.pointless.moddedmasteries.sotf.ShapedCharge
+pleng_mm_sotf_IFFDamping,3,combat unique,,0.75,engineering.pointless.moddedmasteries.sotf.IFFDamping
+pleng_mm_sotf_ShockExposure,4,combat unique,,0.2,engineering.pointless.moddedmasteries.sotf.ShockExposure

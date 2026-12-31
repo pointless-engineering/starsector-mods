@@ -8,6 +8,7 @@ import java.util.concurrent.Callable;
 import org.gradle.api.GradleException;
 import org.gradle.api.Plugin;
 import org.gradle.api.Project;
+import org.gradle.api.artifacts.Dependency;
 import org.gradle.api.file.DuplicatesStrategy;
 import org.gradle.api.file.RegularFile;
 import org.gradle.api.plugins.JavaPlugin;
@@ -61,8 +62,17 @@ public class StarsectorModPlugin implements Plugin<Project> {
         test.getJava().setSrcDirs(List.of());
         test.getResources().setSrcDirs(List.of());
 
-        // The game's jars and the dependency mods' jars. They are looked up only
-        // when compiling, so tasks such as validate work without the game.
+        // Dependency mods built from source (another project of this build, or
+        // a mod project of an included build) are compiled against as projects;
+        // see SourceMods. The rest come from the game's mods folder below.
+        project.setGroup(SourceMods.GROUP);
+        SourceMods sourceMods = new SourceMods(project);
+        project.getConfigurations().getByName(JavaPlugin.COMPILE_ONLY_CONFIGURATION_NAME).getDependencies()
+                .addAllLater(project.getObjects().listProperty(Dependency.class)
+                        .value(ext.getCompileAgainst().map(sourceMods::dependencies)));
+
+        // The game's jars and the installed dependency mods' jars. They are looked
+        // up only when compiling, so tasks such as validate work without the game.
         Provider<String> localProperties = project.getProviders()
                 .fileContents(project.getRootProject().getLayout().getProjectDirectory().file("local.properties"))
                 .getAsText();
@@ -73,7 +83,7 @@ public class StarsectorModPlugin implements Plugin<Project> {
                             StarsectorInstall.locate(rootDir, localProperties.getOrNull(), env.getOrNull());
                     List<File> files = new ArrayList<>();
                     install.gameJars().forEach(p -> files.add(p.toFile()));
-                    install.modJars(ext.getCompileAgainst().get()).forEach(p -> files.add(p.toFile()));
+                    install.modJars(sourceMods.notFromSource(ext.getCompileAgainst().get())).forEach(p -> files.add(p.toFile()));
                     return files;
                 }));
 

@@ -8,3 +8,5 @@ rootProject.name = "starsector-mods"
 
 include("DefaultCharacterNames")
 include("RemnantBlueprintPackage")
+include("ModdedMasteries")
+include("MM-SotF")

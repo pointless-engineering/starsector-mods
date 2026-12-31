@@ -11,10 +11,12 @@ public abstract class StarsectorModExtension {
     public abstract ListProperty<String> getCompileAgainst();
 
     /**
-     * Compiles against the jars of the installed mods with these mod IDs (the
-     * {@code id} in their mod_info.json), for example
-     * {@code compileAgainst("lunalib")}. This doesn't add a runtime dependency:
-     * declare that in mod_info.json.
+     * Compiles against the mods with these mod IDs (the {@code id} in their
+     * mod_info.json), for example {@code compileAgainst("lunalib")}. A mod
+     * built from source (another project of this build, or a mod project of an
+     * included build) is used as a project dependency; any other ID is looked
+     * up among the game's installed mods and their jars are used. This doesn't
+     * add a runtime dependency: declare that in mod_info.json.
      */
     public void compileAgainst(String... modIds) {
         getCompileAgainst().addAll(Arrays.asList(modIds));

@@ -32,8 +32,9 @@ import org.gradle.api.tasks.TaskAction;
  * the modPlugin class has a source file, and a Version Checker .version file
  * (if any) agrees with mod_info.json, points at its published URL and is
  * listed in data/config/version/version_files.csv. IDs we own in namespaces shared by every installed mod
- * must carry {@link #ID_PREFIX}: the mod ID, and the "id" column of CSV files
- * under data/campaign/.
+ * must carry {@link #ID_PREFIX}: the mod ID, the "id" column of CSV files
+ * under data/campaign/, and the Ship Mastery System's mastery IDs and preset
+ * names.
  */
 public abstract class ValidateModTask extends DefaultTask {
     /** Fields every published mod's mod_info.json must set. */
@@ -51,6 +52,20 @@ public abstract class ValidateModTask extends DefaultTask {
      * column is one namespace across all mods, so every row must be prefixed.
      */
     static final String CAMPAIGN_CSV_DIR = "data/campaign/";
+
+    /**
+     * Ship Mastery System (SMS) mastery definitions. Their "id" column names
+     * masteries, which SMS merges across all mods and stores in saves.
+     */
+    static final String SMS_MASTERY_LIST = "data/shipmastery/mastery_list.csv";
+
+    /**
+     * SMS mastery presets. The top-level keys are preset names, which SMS
+     * merges across all mods and which hull assignments refer to. The other
+     * SMS files, mastery_assignments.json and mastery_aliases.json, are keyed
+     * by other mods' hull IDs by design, so they aren't checked.
+     */
+    static final String SMS_MASTERY_PRESETS = "data/shipmastery/mastery_presets.json";
 
     /** The list of Version Checker files that Version Checker reads, relative to the mod folder. */
     static final String VERSION_FILES_CSV = "data/config/version/version_files.csv";
@@ -95,18 +110,24 @@ public abstract class ValidateModTask extends DefaultTask {
         for (File f : getModFiles().getFiles()) {
             Path file = f.toPath();
             String rel = dir.relativize(file).toString();
+            String relPath = rel.replace(File.separatorChar, '/');
             String ext = extension(file);
             if (JSON_EXTENSIONS.contains(ext)) {
                 jsonCount++;
+                Object root;
                 try {
-                    LenientJson.parse(Files.readString(file, StandardCharsets.UTF_8));
+                    root = LenientJson.parse(Files.readString(file, StandardCharsets.UTF_8));
                 } catch (LenientJson.ParseException e) {
                     problems.add(rel + ": invalid JSON: " + e.getMessage());
+                    continue;
+                }
+                if (relPath.equals(SMS_MASTERY_PRESETS)) {
+                    checkPresetNames(rel, root, problems);
                 }
             } else if (ext.equals("csv")) {
                 csvCount++;
-                boolean campaign = rel.replace(File.separatorChar, '/').startsWith(CAMPAIGN_CSV_DIR);
-                checkCsv(rel, Files.readString(file, StandardCharsets.UTF_8), campaign, problems);
+                boolean checkIds = relPath.startsWith(CAMPAIGN_CSV_DIR) || relPath.equals(SMS_MASTERY_LIST);
+                checkCsv(rel, Files.readString(file, StandardCharsets.UTF_8), checkIds, problems);
             }
         }
         checkModInfo(dir, problems);
@@ -158,6 +179,18 @@ public abstract class ValidateModTask extends DefaultTask {
                     && !id.startsWith(ID_PREFIX)) {
                 problems.add(rel + ": line " + row.line() + ": id \"" + id + "\" doesn't start with "
                         + ID_PREFIX);
+            }
+        }
+    }
+
+    private static void checkPresetNames(String rel, Object root, List<String> problems) {
+        if (!(root instanceof Map<?, ?> m)) {
+            problems.add(rel + ": isn't a JSON object");
+            return;
+        }
+        for (Object key : m.keySet()) {
+            if (!String.valueOf(key).startsWith(ID_PREFIX)) {
+                problems.add(rel + ": preset \"" + key + "\" doesn't start with " + ID_PREFIX);
             }
         }
     }

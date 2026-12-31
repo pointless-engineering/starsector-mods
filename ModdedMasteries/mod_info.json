@@ -1,0 +1,12 @@
+{
+  "id": "pleng_modded_masteries",
+  "name": "Modded Masteries",
+  "author": "PointlessEngineering",
+  "version": "1.0.0",
+  "description": "Shared core for the Modded Masteries packs, which give other mods' ships curated Ship Mastery System trees. Adds SMS's Phase Skimmer masteries to the vanilla Degraded Phase Skimmer; otherwise does nothing on its own.",
+  "gameVersion": "0.98.5a-RC10",
+  "jars": ["jars/ModdedMasteries.jar"],
+  "dependencies": [
+    {"id": "shipmasterysystem", "name": "Ship Mastery System"}
+  ]
+}

@@ -1,0 +1,182 @@
+# Per-hull capstones for Secrets of the Frontier's Dustkeeper hulls. Merged into SMS's
+# mastery_assignments.json.
+# Proxy drones (tag sotf_dustkeeper_aux): A = max-CR floor (volume), B = curated ship-system
+# mastery (quality), C = random. Proxies not listed here fall back to the
+# pleng_mm_sotf_dustkeeper_proxy preset (A floor, B/C random). DEX Derelict Accessories' proxies
+# carry the same tag; their per-hull entries are in MM-DEX.
+# Bespoke Dustkeeper droneships: curated A/B pair (no max-CR floor), Remnant-style.
+# Respite/Anapausis/Anamnesis also offer C = OperationsCenterBoost, useful only when the player pilots
+# the ship (Second-in-Command Automation XO skill "Neural Junction"); otherwise Ops Center is inactive.
+# The Picket (PROX) (sotf_picket_aux) has a fixed tree instead (PLAN SF2): levels 1, 3, 4, 6 and max set here, 2 and 5
+# (S-mod capacity) from _DEFAULT_; its own effects need the Shock Package. Max level A floor / B Shock Exposure.
+# Sierra's Pledge and Vow (Concord Shift): curated max level only, separate trees (no alias). B and C are this
+# pack's own effects (mastery_list.csv), active only with Concord Shift.
+{
+  "sotf_warden_aux": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "AAFRangeDamage",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "sotf_defender_aux": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "FlareRegen",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "sotf_picket_aux": {
+    "levels": {
+      "1": {
+        "A": "SpeedHullLevel",
+        "B": "ManeuveringJetsBoost",
+        "C": "ManeuveringJetsMobility"
+      },
+      "3": {
+        "A": "pleng_mm_sotf_ProximityFuse",
+        "B": "HullThresholdDR"
+      },
+      "4": {
+        "A": "pleng_mm_sotf_OverchargedArcs",
+        "B": "ManeuveringJetsDR"
+      },
+      "6": {
+        "A": "pleng_mm_sotf_ShapedCharge",
+        "B": "pleng_mm_sotf_IFFDamping"
+      },
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "pleng_mm_sotf_ShockExposure"
+      }
+    }
+  },
+  "sotf_sentry_aux": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "FMRRegen",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "sotf_bastillon_aux": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "CanisterFlakWhileVenting",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "sotf_berserker_aux": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "BurnDriveDR",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "sotf_keeper_aux": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "FMRRegen",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "sotf_cavalier_aux": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "BurnDriveDR",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "sotf_rampart_aux": {
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "BurnDriveDR",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  },
+  "sotf_doxology": {
+    "levels": {
+      "max": {
+        "A": "HullThresholdDR",
+        "B": "SystemRegenOnKill"
+      }
+    }
+  },
+  "sotf_repose": {
+    "levels": {
+      "max": {
+        "A": "ManeuveringJetsDR",
+        "B": "ManeuveringJetsBoost",
+        "C": "ManeuveringJetsMobility"
+      }
+    }
+  },
+  "sotf_polychronios": {
+    "levels": {
+      "max": {
+        "A": "ECMPackageBoost",
+        "B": "HullThresholdDR"
+      }
+    }
+  },
+  "sotf_respite": {
+    "levels": {
+      "max": {
+        "A": "TemporalShellCRDegradation",
+        "B": "HullThresholdDR",
+        "C": "OperationsCenterBoost"
+      }
+    }
+  },
+  "sotf_anapausis": {
+    "levels": {
+      "max": {
+        "A": "SystemRegenOnKill",
+        "B": "HullThresholdDR",
+        "C": "OperationsCenterBoost"
+      }
+    }
+  },
+  "sotf_anamnesis": {
+    "levels": {
+      "max": {
+        "A": "ArmorRepair",
+        "B": "HullThresholdDR",
+        "C": "OperationsCenterBoost"
+      }
+    }
+  },
+  "sotf_pledge": {
+    "levels": {
+      "max": {
+        "A": "SystemRegenOnKill",
+        "B": "pleng_mm_sotf_ExtraCharge",
+        "C": "pleng_mm_sotf_DeeperConcord"
+      }
+    }
+  },
+  "sotf_vow": {
+    "levels": {
+      "max": {
+        "A": "PhasedArmorRepair",
+        "B": "pleng_mm_sotf_EmergenceStrike",
+        "C": "pleng_mm_sotf_DeeperConcord"
+      }
+    }
+  }
+}

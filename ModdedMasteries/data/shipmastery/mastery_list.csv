@@ -1,0 +1,6 @@
+id,tier,tags,priority,default_strength,script
+# Modded Masteries core: SMS ship-system masteries for vanilla system ids that SMS doesn't cover,,,,,
+# and that more than one faction pack's hulls use (PLAN D11). One-line subclasses; tier/tags/priority/default_strength copied from the SMS 2.1.1 row of the parent effect.,,,,,
+pleng_mm_core_DegradedFastSkimmer,4,combat unique doesnt_affect_modules,,1,engineering.pointless.moddedmasteries.effects.DegradedFastSkimmer
+pleng_mm_core_DegradedSkimmerDR,4,combat unique doesnt_affect_modules,,0.2,engineering.pointless.moddedmasteries.effects.DegradedSkimmerDR
+pleng_mm_core_DegradedSkimmerEMP,4,combat unique doesnt_affect_modules,,4,engineering.pointless.moddedmasteries.effects.DegradedSkimmerEMP

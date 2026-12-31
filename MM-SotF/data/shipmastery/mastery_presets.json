@@ -1,0 +1,16 @@
+# Dustkeeper proxy drones (tag sotf_dustkeeper_aux, automated): A = max-CR floor, B and C random.
+# Hulls with an entry in mastery_assignments.json (this pack's SotF proxies, and MM-DEX's DEX
+# proxies) override the max level with a curated B option.
+{
+  "pleng_mm_sotf_dustkeeper_proxy": {
+    "preset": "_DEFAULT_",
+    "presetCheckScript": "engineering.pointless.moddedmasteries.sotf.DustkeeperProxyCheck",
+    "levels": {
+      "max": {
+        "A": "MaxCRFloor",
+        "B": "RandomMastery 1 4",
+        "C": "RandomMastery 1 4"
+      }
+    }
+  }
+}

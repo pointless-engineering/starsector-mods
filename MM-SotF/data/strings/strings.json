@@ -1,0 +1,24 @@
+# Texts for Modded Masteries: Secrets of the Frontier's own effects (written for this pack).
+# Effects format them with String.format (%s, %1$s ...); the highlighted values come from the code.
+{
+  "pleng_mm_sotf": {
+    "DeeperConcord": "Concord Shift's time-flow bonus while phased is %s greater.",
+    "DeeperConcordPost": "With nothing else changing it, the ship's time while phased runs at %s instead of %s normal speed. Captain skills and hullmods that change phase time flow combine with this. Ships without Concord Shift are unaffected.",
+    "ExtraCharge": "Concord Shift has %s charge.",
+    "ExtraChargePost": "The extra charge is ready from the start of each battle and regenerates like the others. Ships without Concord Shift are unaffected.",
+    "EmergenceStrike": "For %s seconds after leaving Concord Shift's phase, weapons deal %s more damage.",
+    "EmergenceStrikePost": "Applies to ballistic, energy and missile weapons. Every exit from phase restarts the timer. Ships without Concord Shift are unaffected.",
+    "EmergenceStrikeTitle": "emergence strike",
+    "EmergenceStrikeStatus": "weapon damage",
+    "ProximityFuse": "The Shock Package arms itself as soon as an enemy ship is within %s su ahead (within %s of the ship's heading).",
+    "ProximityFusePost": "Only while the AI flies the ship: a ship you pilot yourself arms as usual. Fighters, phased ships and wrecks don't set it off. Ships without the Shock Package are unaffected.",
+    "OverchargedArcs": "While the Shock Package is armed, every %s seconds an extra arc strikes an enemy ship within %s su for %s energy and %s EMP damage, through shields.",
+    "OverchargedArcsPost": "The extra arc picks the second-nearest enemy ship, so it seldom hits the package's own target; with only one ship in range it strikes that one. Fighters and phased ships are not targets. Ships without the Shock Package are unaffected.",
+    "ShapedCharge": "Enemy ships hit by the detonation also gain %s of their maximum flux as hard flux.",
+    "ShapedChargePost": "On top of the flux the detonation already adds. Allied ships caught in it are unaffected. Ships without the Shock Package are unaffected.",
+    "IFFDamping": "Allied ships take %s less damage from this ship's detonation, and %s of the flux it adds to them drains away at once.",
+    "IFFDampingPost": "Enemy ships still take the detonation in full. Ships without the Shock Package are unaffected.",
+    "ShockExposure": "Enemy ships hit by the detonation take %s more damage for %s seconds.",
+    "ShockExposurePost": "Applies to shield, armor and hull damage from any source. Another detonation restarts the timer instead of stacking. Ships without the Shock Package are unaffected."
+  }
+}
